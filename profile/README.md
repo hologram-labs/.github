@@ -5,4 +5,4 @@
 </picture>
 </p>
 
-<p align="center"><a href="https://github.com/Hologram-Technologies/Hologram"><b>See current work in Hologram →</b></a></p>
+<p align="center"><a href="https://github.com/Hologram-Technologies/Hologram"><b>See Hologram today →</b></a></p>
