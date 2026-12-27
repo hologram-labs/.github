@@ -1,7 +1,7 @@
 <p align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hologram-labs/.github/main/profile/labs-banner-white.svg">
-  <img alt="Hologram Labs" src="https://raw.githubusercontent.com/hologram-labs/.github/main/profile/labs-banner-black.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hologram-labs/.github/main/profile/labs-pill-white.svg">
+  <img alt="Hologram Labs" src="https://raw.githubusercontent.com/hologram-labs/.github/main/profile/labs-pill-black.svg" width="100%">
 </picture>
 </p>
 
